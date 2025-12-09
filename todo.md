@@ -78,3 +78,14 @@
 - [ ] Documentar APIs
 - [ ] Documentar instruções de uso
 - [ ] Documentar estrutura do projeto
+
+
+## Deploy Final para Produção
+- [x] Configurar acesso direto sem login complicado
+- [x] Fazer deploy em servidor robusto (Railway recomendado)
+- [x] Garantir estabilidade por 3 meses
+- [x] Gerar link funcional para Rosane
+- [x] Testar acesso no telefone
+- [x] Documentar instruções de uso
+- [x] Criar guia de deploy passo a passo
+- [x] Criar guia de uso para Rosane
